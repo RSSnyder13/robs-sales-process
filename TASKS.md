@@ -6,16 +6,16 @@ The morning and hourly runs are built from these six tasks, and the founder can 
 
 1. **Is it a sales call (AI Rob).** For a meeting with someone outside the company, give **AI Rob** the invite and, if the buyer already has a deal, the deal's whole file. Ask it the "which call is this" job: is it a sales call, and which step is it. List any non-sales meetings you skipped in the day's run log, so the founder can correct them. Skip a call that already has a prep folder for this time, unless the deal changed since.
 2. **The deal.** If the deal exists, gather its whole file (`AI-ROB.md`, "Give AI Rob the context"). If it's new, create `deals/<person-company>/deal.md` (format in `deals/README.md`) with only facts copied as they came: the people, company, emails, dates and links from the invite, the email thread and the CRM. Set `stage` from AI Rob's answer in step 1 and `pull` to `unknown`. Save anything public about the buyer's situation in `raw/evidence/` as it came, without picking or summarizing.
-3. **The plan (AI Rob).** Ask **AI Rob** for the call plan (the "call plan" job: for a first call with this person AI Rob runs its Call 1 prep, for the next call with the same champion its Call 2 prep). Give it the deal's whole file, this step's section of `gtm/sales-process.md` with the founder's own script for it, word for word, the seller's section of `gtm/coaching.md`, and the seller's reviewed calls. Ask it to compare the founder's script with its own for this call and to fit the founder's script to this buyer. Save its answer as it came as `deals/<deal>/prep/<YYYY-MM-DD-HHMM>/plan.md`. AI Rob's procedure decides the sections; for a first call they are:
-   - questions only the founder can answer, first,
-   - the crib sheet (the call on one screen),
-   - where the founder's script differs from AI Rob's for this call,
-   - what we know and what we still have to find out,
-   - the script, fitted to this buyer,
+3. **The plan (AI Rob).** Ask **AI Rob** for the call plan (the "call plan" job: for a first call with this person AI Rob runs its Call 1 prep, for the next call with the same champion its Call 2 prep). Give it the deal's whole file, this step's section of `gtm/sales-process.md` with the founder's own script for it, word for word, the seller's section of `gtm/coaching.md`, and the seller's reviewed calls. Save its answer as it came as `deals/<deal>/prep/<YYYY-MM-DD-HHMM>/plan.md`. AI Rob's procedure decides the sections; for a first call they are:
+   - questions only the founder can answer, if any,
+   - who this is,
+   - their PULL so far, in their words,
+   - what to find out,
+   - the next step to book on the call,
    - coaching, only where the seller's own reviewed calls back it,
-   - what to do if the call goes sideways.
+   - the founder's script for this step, as written.
 
-   Don't change the founder's script in `gtm/sales-process.md` from here. The differences AI Rob found go in the email for the founder to see, and in the run log for the weekly "script versus approach" job.
+   Also save the founder's script for this step, as it is in `gtm/sales-process.md` with every later change applied, as `script.md` in the same prep folder, copied, not rewritten. It goes with the prep as its own attachment.
 4. **The materials (AI Rob).** Find the materials this step lists in `gtm/sales-process.md`. Have **AI Rob** make each one. Give it the plan from step 3, the template in `gtm/materials/<step>/`, the deck this buyer saw last time if there was one, and `gtm/writing.md`. Save each in the same prep folder:
    - the deck, `deck.html` (the "sales deck" job),
    - the buyer doc, `buyer-doc.md`,
