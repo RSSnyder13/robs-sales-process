@@ -14,8 +14,8 @@ Formatting is never editing. Every file goes in with AI Rob's words as they are:
 - **A card is fields, never one paragraph.** Each part of a card gets a small gray label and its own text under it: `PULL`, `What's happening`, `The one thing to get`, `Before the call`, `Coaching`, `Next step`, `Do today`. Use only the parts the card has, with the label AI Rob's file gives where it gives one. When AI Rob's file has questions for the founder, they are the card's first field, `Needs your answer`. A field with several points (coaching reminders, things to check) is a list, one point per item. The text under each label is copied as AI Rob wrote it.
 - **Buyer quotes look like quotes.** A line in the buyer's own words goes in a quote block (the template's `blockquote`), in the cards and in the attached documents.
 - **Drafts look like drafts.** A drafted email to a buyer goes in a gray box with a line above it saying where it is: `In your drafts, in your thread with Dana`, or `For Slack (#channel), not email`. Keep its own paragraphs; it should look like the email the buyer will get. Only the words the buyer will read go in the box. AI Rob's notes to the founder about the draft ("before sending", "why it changed", the reasoning) go under the box as their own field.
-- **A call's card carries its crib sheet.** For a call, the card shows the plan's questions for the founder, then its crib sheet, copied line for line (the call on one screen). The rest of the plan is attached.
-- **Full documents are attachments.** Each full file (the plan and script, the review, the buyer doc, the agreement, the weekly report) is attached as its own HTML file, built from "The attached document" template below and named for what it is (`Plan - Dana - Acme - Dec 10 16:00.html`, `Review - Dana - Acme - Dec 10.html`). The card says what's attached ("Full plan and deck attached"). A draft to a buyer stays in the body, in its card, and isn't attached.
+- **A call's card carries its prep.** For a call, the card shows the plan, everything above its script, copied line for line, each part under its own label (`Needs your answer`, `Who`, `Their PULL so far`, `Find out`, `Next step`, `Coaching`). The founder's script is attached (`Script - Call 1 - Acme.html`).
+- **Full documents are attachments.** Each full file (the plan and script, the review, the buyer doc, the agreement, the weekly report) is attached as its own HTML file, built from "The attached document" template below and named for what it is (`Script - Call 1 - Acme.html`, `Review - Dana - Acme - Dec 10.html`). The card says what's attached ("Script and deck attached"). A draft to a buyer stays in the body, in its card, and isn't attached.
 - **Work with no AI Rob procedure is marked.** Anything from a job `AI-ROB.md` lists as "none yet" gets one small gray line under it: "No AI Rob procedure for this yet: this part was written by analogy, not by Rob's method."
 - **Render each file's Markdown, don't flatten it.** Its headings become headings, its lists become lists, its tables become tables, its bold stays bold, and each of its paragraphs stays its own paragraph. Never run a file together into one block of text.
 - **Short lines of air.** 16px text, line height 1.5, a blank space between paragraphs, max 600px wide. No color except the template's.
@@ -50,12 +50,6 @@ Fill in the parts in `{curly braces}`, repeat a card or a document as many times
     <!-- Questions for the founder, always first when there are any -->
     <p style="margin:0 0 2px;font-size:13px;font-weight:600;color:#b3261e;">Needs your answer</p>
     <ul style="margin:0 0 14px;padding-left:20px;"><li style="margin:0 0 6px;">{question}: {what it changes}</li></ul>
-
-    <!-- A call's crib sheet, line for line -->
-    <div style="background:#f4f4f2;border-radius:4px;padding:14px 16px;margin:0 0 14px;font-size:15px;">
-      <p style="margin:0 0 2px;font-size:12px;font-weight:600;color:#777;text-transform:uppercase;letter-spacing:.06em;">{crib sheet label}</p>
-      <p style="margin:0 0 10px;">{crib sheet line}</p>
-    </div>
 
     <!-- One field per part of the card -->
     <p style="margin:0 0 2px;font-size:13px;font-weight:600;color:#777;">{PULL / What's happening / The one thing to get / Coaching / Next step}</p>
