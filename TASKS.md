@@ -26,7 +26,7 @@ The morning and hourly runs are built from these six tasks, and the founder can 
 
 ## Review a call
 
-1. **Which calls.** A call that ended and has a prep folder is a sales call (AI Rob said so when it was prepped). For any other call with someone outside the company, ask **AI Rob** the "which call is this" job first, with the invite and the deal's whole file if there is one.
+1. **Which calls.** Only sales calls get a review and a follow-up. A call that ended and has a prep folder is a sales call (AI Rob said so when it was prepped). A call with no one from outside the company is not one: skip it. For any other call, ask **AI Rob** the "which call is this" job first, with the invite and the deal's whole file if there is one. If AI Rob says it isn't a sales call, stop there: no review, no follow-up, no draft, no deal folder. List the calls you skipped in the run's section of the run log, so the founder can correct them. A transcript the founder pastes or names is reviewed as asked.
 2. **The transcript.** Get it from the call recorder. If it isn't there yet, leave the call for the next run. If it still isn't there three hours after the call, ask the founder for it once. Skip a call that already has a review folder.
 3. **The review (AI Rob).** Ask **AI Rob** for an extreme deal review of the call. Give it the transcript, the prep plan and materials for this call, the deal's whole file, and the seller's section of `gtm/coaching.md`. Save it as `deals/<deal>/reviews/<YYYY-MM-DD-HHMM>/review.md`. It covers:
    - PULL: the grade, the deciding evidence in the buyer's words, and what this call says about the case study,

@@ -22,7 +22,7 @@ Find the last "Hourly" or "Morning" section in `automations/runs/`. Everything b
 
 ## 2. The work, in this order
 
-1. **Calls that ended.** For every sales call on the calendar that ended since the last run, run "Review a call".
+1. **Calls that ended.** For every call that ended since the last run, run "Review a call". Its step 1 decides, with AI Rob, whether it's a sales call; only sales calls get a review and a follow-up, and the rest are listed as skipped.
 2. **Buyer emails.** For every unanswered email from a buyer in an open deal, run "Reply to a buyer".
 3. **Deals that changed.** Run "Check the deals" for the open deals where something happened since the last run and that steps 1 and 2 didn't already cover: an email went out, a meeting was booked, cancelled or missed, the CRM changed, or a `next_step` date passed today.
 4. **Calls booked since the morning.** For each call today with no prep yet, run "Prep a call".
@@ -30,7 +30,7 @@ Find the last "Hourly" or "Morning" section in `automations/runs/`. Everything b
 
 ## 3. Record it
 
-Add an "Hourly" section to `automations/runs/YYYY-MM-DD.md` with what ran, for which deals and calls, and what was sent.
+Add an "Hourly" section to `automations/runs/YYYY-MM-DD.md` with what ran, for which deals and calls, what was sent, and the calls skipped as not sales calls.
 
 ## 4. Send it
 
