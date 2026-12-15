@@ -22,7 +22,7 @@ Find the last "Hourly" or "Morning" section in `automations/runs/`. Everything b
 
 ## 2. The work, in this order
 
-1. **Calls that ended.** For every call that ended since the last run, run "Review a call". Its step 1 decides, with AI Rob, whether it's a sales call; only sales calls get a review and a follow-up, and the rest are listed as skipped.
+1. **Calls that ended.** For every call that ended since the last run, run "Review a call". AI Rob decides there whether it was a sales call, once before the call and again from the transcript; only sales calls get a review and a follow-up, and the rest are listed as skipped.
 2. **Buyer emails.** For every unanswered email from a buyer in an open deal, run "Reply to a buyer".
 3. **Deals that changed.** Run "Check the deals" for the open deals where something happened since the last run and that steps 1 and 2 didn't already cover: an email went out, a meeting was booked, cancelled or missed, the CRM changed, or a `next_step` date passed today.
 4. **Calls booked since the morning.** For each call today with no prep yet, run "Prep a call".
