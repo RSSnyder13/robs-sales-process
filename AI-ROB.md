@@ -67,7 +67,7 @@ Each job below gets the context above that fits it: "one deal" for every job abo
 |---|---|---|---|
 | Sales audit | Who has PULL, where deals die, the case study, the sales process and scripts, the first coaching | setup | `do-audit.md` |
 | Step materials | For one step of the sales process: the deck, the follow-up email, and the agreement where the deal closes | setup, weekly | `do-sales-deck.md`, `do-follow-up-email.md`, `do-order-form.md` |
-| Which call is this | Is this meeting a sales call, and which step of the sales process is it | morning, hourly | none yet |
+| Which call is this | Is this meeting a sales call, and which step of the sales process is it. Asked before the call (invite and history) and again after it (transcript) | morning, hourly | none yet |
 | Call plan | The plan and script for this call, fitted to this buyer, with the seller's coaching reminders | morning, hourly | first call with this person: `do-call-1-prep.md`; next call with the same champion: `do-call-2-prep.md` |
 | Sales deck | The deck for this call, as one self-contained HTML file | morning, hourly | `do-sales-deck.md` |
 | Buyer doc or agreement | What the buyer gets before or at this step | morning, hourly | buyer doc: `do-call-2-prep.md`; agreement: `do-order-form.md` |
