@@ -1,7 +1,7 @@
 ---
 name: hourly
 description: The Sales Process hourly run. Through the working day it has AI Rob (through Skillfully) review every sales call that just ended and draft the next step, draft a reply to every buyer email, check any deal where something changed, prep calls booked since the morning, and remind the founder before each call. Each one goes to the founder by email as soon as it's ready. Use for "review my call", "review my call with ...", a pasted call transcript, "help me reply to ...", "what should I do about ...", "prep my call with ...", "make the deck for my call 2", "draft the agreement for ...", or the hourly scheduled run.
-version: 0.4.2
+version: 0.4.3
 ---
 
 # Hourly
