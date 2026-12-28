@@ -1,7 +1,7 @@
 ---
 name: setup
 description: The setup automation, and the way into Sales Process. With almost no questions, it pulls the founder's past sales calls (Fathom, Granola or any call recorder), email, calendar, CRM and docs, has AI Rob (through Skillfully) audit them, and has AI Rob write the founder's ICP (case study), sales process, scripts and materials for every step. It shows it all on one page, schedules the daily and weekly automations, and only then asks the founder what's different. Use for "get started", "set me up", "set up Sales Process", "set up my sales process", "audit my sales", and whenever another automation finds Sales Process isn't set up.
-version: 0.4.2
+version: 0.4.3
 ---
 
 # Setup
@@ -82,6 +82,7 @@ Fill in `automations/settings.md` with its defaults, without asking. Take the se
 | Hourly | Every hour, 9:00 to 18:00 on weekdays | `hourly`: calls that ended reviewed, buyer emails answered, deals that changed checked, new calls prepped, a reminder before each call. |
 | Weekly | Friday, 15:00 | `weekly` |
 
+* A scheduled prompt says only which run to do and where the brain is. Never put what goes in a message, or how it looks, in the prompt: it would override the plugin, and the founder would stop getting improvements. If an existing scheduled prompt does that, replace it.
 * Use the agent's own scheduler if it has one. Otherwise use cron with the agent's command line, for example: `30 7 * * 1-5 cd <brain> && claude -p "Run the Sales Process morning run." --permission-mode acceptEdits`.
 * Every scheduled run needs the Skillfully connector, so schedule it somewhere the connector is available. If a run ends up somewhere without it, it stops and tells the founder (`AI-ROB.md`).
 * If Sales Process was scheduled before with the old runs (`deal-check`, `call-prep`, `call-review`, `weekly-review`), replace those scheduled tasks with these three.

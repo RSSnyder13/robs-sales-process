@@ -1,7 +1,7 @@
 ---
 name: morning
 description: The Sales Process morning run. Before the day starts, it has AI Rob (through Skillfully) check every open deal, learn from what the founder sent yesterday, and prep every sales call on today's calendar (plan, script, deck, buyer doc or agreement), then sends the founder one email with all of it. Use for "prep my calls for today", "check my deals", "who's ghosting me", "what needs me today", "review my pipeline", or the weekday morning scheduled run.
-version: 0.4.2
+version: 0.4.3
 ---
 
 # Morning
