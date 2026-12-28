@@ -22,7 +22,7 @@ This file is for people and agents changing the automations or the brain templat
 - **Automations write only into the founder's brain,** using the paths in `brain/AGENTS.md`. If an automation needs a new file, add it to `brain/` and to the table in `brain/AGENTS.md`.
 - **Refer to plugin files with `${CLAUDE_PLUGIN_ROOT}`** (for example `${CLAUDE_PLUGIN_ROOT}/brain/`), never with `../` paths.
 - **Every `SKILL.md` keeps the plugin-root note** under its title: "> `${CLAUDE_PLUGIN_ROOT}` is the Sales Process folder, two levels up from this `SKILL.md`. If the variable isn't set (Codex, ChatGPT, Claude.ai), use that folder." Codex and uploaded skills don't set the variable, and `scripts/build-skill-zips.js` rewrites this line for the zips (it fails if the line is missing).
-- **One version, four places.** Keep `version` the same in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` (metadata and the plugin entry) and `.codex-plugin/plugin.json` (and in `package.json` and each `SKILL.md`). Release by pushing a `v*` tag.
+- **One version, four places.** Keep `version` the same in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json` (metadata and the plugin entry) and `.codex-plugin/plugin.json` (and in `package.json` and each `SKILL.md`). Merging a new version to main releases it.
 
 ## Layout
 
@@ -40,4 +40,4 @@ scripts/        builds the skill zips for ChatGPT and Claude.ai
 
 ## Releasing
 
-Bump the version everywhere listed above, then push a tag (`git tag v0.3.0 && git push --tags`). The release workflow builds the skill zips (`npm run build:skills`) and attaches them to the release.
+Bump the version everywhere listed above and merge to main. The release workflow sees the new version, builds the skill zips (`npm run build:skills`), and publishes them as a release. Don't push a tag by hand.
