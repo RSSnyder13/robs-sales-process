@@ -34,7 +34,7 @@ last_contact: 2026-11-17
 
 ## Now (2026-11-17)
 
-Where the deal stands, what has to happen next, and the latest review: reviews/2026-11-17-1430/
+AI Rob's deal overview, copied, and the latest review: reviews/2026-11-17-1430/
 
 ---
 

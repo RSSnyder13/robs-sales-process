@@ -71,10 +71,10 @@ Each job below gets the context above that fits it: "one deal" for every job abo
 | Call plan | The plan and script for this call, fitted to this buyer, with the seller's coaching reminders | morning, hourly | first call with this person: `do-call-1-prep.md`; next call with the same champion: `do-call-2-prep.md` |
 | Sales deck | The deck for this call, as one self-contained HTML file | morning, hourly | `do-sales-deck.md` |
 | Buyer doc or agreement | What the buyer gets before or at this step | morning, hourly | buyer doc: `do-call-2-prep.md`; agreement: `do-order-form.md` |
-| Extreme deal review | The review of a call that just happened: PULL, coaching, the sales process, the next step | hourly | `extreme-deal-review.md` |
+| Extreme deal review | The review of a call that just happened: the deal overview first, then the next action and the rest of its procedure | hourly | `extreme-deal-review.md` |
 | Follow-up email | The recap or follow-up after a call, from its review | hourly | `do-follow-up-email.md` |
 | Reply to a buyer | The reply to an email a buyer sent | hourly | `do-sales-email.md` |
-| Deal review | Which open deals need a move today, what the move is, and the draft | morning, hourly | `do-deal-review.md` |
+| Deal review | The deal overview for each open deal, which need a move today, what the move is, and the draft | morning, hourly | `do-deal-review.md` |
 | Triage the email | From everything a run made, which items go in the founder's email, in what order, and why any are left out | morning, hourly | none yet |
 | Learn from an edit | What the founder changed in a draft before sending it, and what that says about how they write | morning | none yet |
 | Script versus approach | Across calls: where the seller follows the script and where they do something else, whether it matters, and whether to change the script, the approach, or both | weekly | `do-call-script.md` (UPDATE) |
